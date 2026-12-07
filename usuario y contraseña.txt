@@ -1,7 +1,0 @@
-credenciales para inicio de sesión en la app web SMART PARKING:
-
-
-nombre de usuario:  sena01
-
-
-clave: 123
